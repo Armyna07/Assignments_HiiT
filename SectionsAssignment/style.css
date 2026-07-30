@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-light: #f5f1eb;
+  --bg-section: #ede7de;
+  --text-dark: #2b2b2b;
+  --accent: #a67c52;
+  --btn-bg: #1a1a1a;
+  --btn-text: #ffffff;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  background: var(--bg-light);
+  color: var(--text-dark);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: var(--bg-light);
+}
+
+.navbar .logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--text-dark);
+}
+
+.navbar ul {
+  list-style-type: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar ul li a {
+  color: var(--text-dark);
+  text-decoration: none;
+}
+
+.navbar ul li a.active {
+  text-decoration: underline;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.hero {
+  height: 70vh;
+  background-image: url("hero.jfif");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+}
+
+.hero-content {
+  max-width: 500px;
+  background: rgba(245, 241, 235, 0.75);
+  padding: 30px;
+}
+
+.hero-content h1 {
+  font-size: 45px;
+  margin-bottom: 15px;
+  color: var(--text-dark);
+}
+
+.hero-content p {
+  margin-bottom: 20px;
+  color: var(--text-dark);
+}
+
+.features {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 60px 40px;
+  background: var(--bg-light);
+}
+
+.feature-card {
+  background: var(--bg-section);
+  padding: 30px;
+  text-align: center;
+  width: 250px;
+}
+
+.feature-card h3 {
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+.about {
+  display: flex;
+  padding: 60px 40px;
+  gap: 40px;
+  align-items: center;
+  background: var(--bg-section);
+}
+
+.about-image {
+  width: 45%;
+  height: 350px;
+  background-image: url("about.jfif");
+  background-size: cover;
+  background-position: center;
+}
+
+.about-content {
+  width: 55%;
+}
+
+.about-content .label {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.about-content h2 {
+  font-size: 32px;
+  margin: 10px 0 15px;
+  color: var(--text-dark);
+}
+
+.about-content p {
+  margin-bottom: 20px;
+  color: var(--text-dark);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--bg-section);
+  color: var(--text-dark);
+}
